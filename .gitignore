@@ -1,3 +1,10 @@
 __pycache__/
 .ipynb_checkpoints/
 figures/
+_build_nb.py
+_stage*.ipynb
+_out*.txt
+_show_history.py
+_gru_*.py
+_compare_runs.py
+_sel_run1.json
